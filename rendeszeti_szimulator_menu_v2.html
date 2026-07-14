@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Rendészeti Szimulátor — Főmenü</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage" id="homeView">
+  <div class="poster-wrap">
+    <img id="posterImg" src="poster-original.jpg" alt="Rendészeti Szimulátor nyitóképernyő">
+
+    <div class="menu-overlay" id="menuOverlay">
+      <button class="menu-item" data-key="tananyag">Tananyag</button>
+      <button class="menu-item" data-key="gyakorlo">Gyakorlótér</button>
+      <button class="menu-item" data-key="ellenorzes">Ellenőrzés</button>
+      <button class="menu-item" data-key="haladas">Haladásom</button>
+      <button class="menu-item" data-key="jogszabaly">Jogszabályok</button>
+      <button class="menu-item" data-key="sugo">Súgó</button>
+    </div>
+  </div>
+
+  <div class="infostrip" id="infostrip">
+    <b>Előnézet</b>
+    Kattints egy menüpontra a poszteren — a Tananyag és a Gyakorlótér már ki is nyílik, a többi egyelőre csak előnézeti leírást mutat itt.
+  </div>
+
+  <div class="note">
+    Megjegyzés: a Tananyag és a Gyakorlótér mögött a poszter elmosva/elsötétítve marad háttérként — így az alkalmazás egységes, a nyitóképernyőből szervesen "kinyíló" térnek hat, nem egy különálló oldalnak. Minden kép és leírás jelenleg placeholder.
+  </div>
+</div>
+
+<div class="bg-blur" id="bgBlur"></div>
+
+<!-- TANANYAG SCREEN -->
+<div class="screen" id="tananyagScreen">
+  <div class="board">
+    <div class="board-header">
+      <div>
+        <div class="board-title">Tananyag</div>
+        <div class="board-sub" id="tananyagBoardSub">bűnügyi szolgálati ismeretek</div>
+      </div>
+      <button class="backbtn" data-close="tananyagScreen">✕ Vissza</button>
+    </div>
+    <div class="tananyag-tabbar" id="tananyagTabbar">
+      <button class="law-tab tananyag-tab active" data-module="minta">Minta</button>
+      <button class="law-tab tananyag-tab" data-module="rtv">Rtv.</button>
+      <button class="law-tab tananyag-tab" data-module="be">Be.</button>
+      <button class="law-tab tananyag-tab" data-module="mav">Mavtv.</button>
+    </div>
+    <div class="list-scroll" id="topicList"></div>
+  </div>
+</div>
+
+<!-- GYAKORLÓTÉR SCREEN -->
+<div class="screen" id="gyakorloScreen">
+  <div class="board">
+    <div class="board-header">
+      <div>
+        <div class="board-title">Gyakorlótér</div>
+        <div class="board-sub">Szituációk — görgesd oldalra</div>
+      </div>
+      <button class="backbtn" data-close="gyakorloScreen">✕ Vissza</button>
+    </div>
+    <div class="hscroll" id="situList"></div>
+  </div>
+</div>
+
+<!-- SITUATION PLAYER -->
+<div class="situ-player" id="situPlayer">
+  <div class="situ-topbar">
+    <div class="situ-topbar-title" id="situTopTitle"></div>
+    <button class="situ-help-btn" id="situHelpBtn">Súgó</button>
+    <button class="situ-exit-btn" id="situExitBtn">✕ Kilépés</button>
+  </div>
+  <div class="situ-imgwrap" id="situImgWrap">
+    <img class="situ-bg" id="situBg" src="" alt="">
+    <div class="situ-hotspot" id="situHotspot">
+      <span class="situ-hotspot-ping"></span>
+      <span class="situ-hotspot-dot"></span>
+      <span class="situ-hotspot-tag" id="situHotspotTag"></span>
+    </div>
+  </div>
+  <div class="situ-progress" id="situProgress"></div>
+
+  <div class="situ-panel-backdrop" id="situPanelBackdrop">
+    <div class="situ-panel" id="situPanel"></div>
+  </div>
+</div>
+
+<!-- TOPIC EXPAND MODAL -->
+<div class="modal-backdrop" id="topicModal">
+  <div class="modal-card" id="modalCard">
+    <div class="ph-img" id="modalImg">
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="4" width="20" height="16" stroke="#20180c" stroke-width="2"/><circle cx="8" cy="10" r="2" fill="#20180c"/><path d="M3 18l6-6 4 4 3-3 5 5" stroke="#20180c" stroke-width="2"/></svg>
+    </div>
+    <div class="mtitle" id="modalTitle">Témakör</div>
+    <div class="mdesc" id="modalDesc">Lorem ipsum</div>
+    <img class="modal-explain-img" id="modalExplainImg" alt="">
+    <button class="law-jump-btn" id="modalLawBtn">Jogszabály megtekintése</button>
+    <button class="teszt-btn" id="modalTesztBtn">Teszt indítása</button>
+    <button class="modal-close" id="modalClose">Bezár</button>
+  </div>
+</div>
+
+<!-- JOGSZABÁLYOK SCREEN -->
+<div class="screen" id="jogszabalyScreen">
+  <div class="board law-board">
+    <div class="board-header">
+      <div>
+        <div class="board-title">Jogszabályok</div>
+        <div class="board-sub" id="lawBoardSub">Válaszd ki a jogszabályt</div>
+      </div>
+      <button class="backbtn" data-close="jogszabalyScreen">✕ Vissza</button>
+    </div>
+    <div class="law-tabbar" id="lawTabbar">
+      <button class="law-tab" data-statute="rtv">Rtv.</button>
+      <button class="law-tab" data-statute="be">Be.</button>
+      <button class="law-tab" data-statute="mav">Mavtv.</button>
+    </div>
+    <button class="law-return-btn" id="lawReturnBtn">‹ Vissza a témakörhöz</button>
+    <div class="law-content list-scroll" id="lawContent"></div>
+  </div>
+</div>
+
+<!-- QUIZ MODAL -->
+<div class="modal-backdrop" id="quizModal">
+  <div class="modal-card quiz-card">
+    <div class="mtitle" id="quizTitle">Teszt</div>
+    <div class="quiz-progress" id="quizProgress">1. / 3. kérdés</div>
+    <div class="quiz-body" id="quizBody"></div>
+    <div class="quiz-actions">
+      <button class="modal-close" id="quizCheckBtn">Ellenőrzés</button>
+      <button class="modal-close" id="quizNextBtn">Következő</button>
+    </div>
+    <button class="modal-close quiz-quit-btn" id="quizCloseBtn">Bezárás</button>
+  </div>
+</div>
+
+<script src="rtv-data.js"></script>
+<script src="statutes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

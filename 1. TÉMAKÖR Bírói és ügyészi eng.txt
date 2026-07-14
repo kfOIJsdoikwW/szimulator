@@ -1,0 +1,39 @@
+### 1. TÉMAKÖR: Bírói és ügyészi engedélyhez kötött és nem kötött leplezett eszközök elhatárolása
+
+#### Elméleti kifejtés (Tananyag tartalom)
+
+A büntetőeljárás során alkalmazott leplezett eszközök olyan különleges bűnüldözési tevékenységek, amelyeket az erre feljogosított szervek az érintett tudta nélkül, alapvető jogok korlátozásával végeznek. Az eljárásjogi garanciák érvényesítése érdekében a törvény a leplezett eszközöket az engedélyezési szintjük alapján három kategóriába sorolja: bírói vagy ügyészi engedélyhez nem kötött, ügyészi engedélyhez kötött, valamint bírói engedélyhez kötött eszközök.
+
+* **Bírói vagy ügyészi engedélyhez nem kötött eszközök:** Ezeket a feljogosított szervek önállóan, saját hatáskörben alkalmazhatják információgyűjtésre vagy -ellenőrzésre. Ide tartozik a titkosan együttműködő személy igénybevétele, a rejtett megfigyelés (figyelés technikai rögzítése), a sérülést nem okozó csapda, vagy a hírközlő eszközök technikai azonosító adatainak titkos megszerzése.
+
+
+* **Ügyészi engedélyhez kötött eszközök:** Olyan intézkedések, amelyek alkalmazásához az ügyészség előzetes engedélye szükséges. Ide tartozik a fizetési műveletek megfigyelése vagy teljesítésük felfüggesztése, az álvásárlás (színlelt megállapodás dolog megszerzésére), a fedett nyomozó alkalmazása, valamint a fedőokiratok és fedőadatok felhasználása.
+
+
+* **Bírói engedélyhez kötött eszközök:** A legsúlyosabb alapjog-korlátozással járó eszközök, amelyek kizárólag független bíró előzetes engedélyével, esetenként legfeljebb 90 napra alkalmazhatók. Ide tartozik a lehallgatás (kommunikáció tartalmának rögzítése), a titkos kutatás (lakás, jármű titkos átkutatása), a hely titkos megfigyelése (technikai eszköz elhelyezése lakásban), a küldemény titkos megismerése (postai csomag felbontása) és az információs rendszer titkos megfigyelése.
+
+
+
+#### Gyakorlati példa a megértéshez
+
+Ha a nyomozó hatóságnak csupán arra van szüksége, hogy megállapítsa egy bűncselekménnyel összefüggésbe hozható mobiltelefon technikai azonosító adatait vagy földrajzi hollétét, azt külön bírói vagy ügyészi engedély nélkül, önállóan is megteheti technikai eszközzel. Ha azonban a nyomozók az adott telefonon zajló beszélgetések vagy üzenetváltások tényleges tartalmát szeretnék titokban megismerni és rögzíteni, ahhoz már kötelezően bírói engedélyt, azaz lehallgatást kell beszerezniük. Amennyiben ugyanebben az ügyben színlelt megállapodással (álvásárlással) akarnak tárgyi bizonyítási eszközt beszerezni az elkövetőktől, úgy ügyészi engedélyért kell folyamodniuk.
+
+#### Releváns jogszabályi kivonatok
+
+> **2017. évi XC. törvény (Be.)**
+> * **214. § (4)** „A büntetőeljárásban a) bírói vagy ügyészi engedélyhez nem kötött, b) ügyészi engedélyhez kötött, valamint c) bírói engedélyhez kötött leplezett eszközök alkalmazhatók.”
+> 
+> 
+> * **215. § (5)** „A leplezett eszközök alkalmazására feljogosított szerv a bűncselekménnyel kapcsolatba hozható a) személyt, lakást, egyéb helyiséget, bekerített helyet, nyilvános vagy a közönség részére nyitva álló helyet, illetve járművet, vagy b) tárgyi bizonyítási eszközt képező dolgot titokban megfigyelhet, a történtekről információt gyűjthet, valamint az észlelteket technikai eszközzel rögzítheti (a továbbiakban: rejtett figyelés).”
+> 
+> 
+> * **215. § (9)** „A leplezett eszközök alkalmazására feljogosított szerv a bűncselekmény megszakítása, a bűncselekmény elkövetőjének azonosítása, illetve a bizonyítás érdekében elektronikus hírközlő hálózat vagy eszköz útján, illetve információs rendszeren folytatott kommunikáció tényének a megállapításához, az elektronikus hírközlő eszköz vagy információs rendszer azonosításához, illetve hollétének megállapításához szükséges adatokat titokban technikai eszközzel megszerezheti.”
+> 
+> 
+> * **221. §** „Az ügyészség engedélyével a) a bűncselekménnyel feltehetően összefüggésbe hozható dolog vagy annak mintája megszerzésére vagy szolgáltatás igénybevételére, b) az eladó bizalmának erősítése céljából a bűncselekményre vonatkozó tárgyi bizonyítási eszközt eredményező dolog megszerzésére vagy szolgáltatás igénybevételére, c) a bűncselekmény elkövetőjének elfogása, illetve tárgyi bizonyítási eszköz biztosítása érdekében dolog megszerzésére vagy szolgáltatás igénybevételére irányuló színlelt megállapodás köthető és teljesíthető.”
+> 
+> 
+> * **222. § (1)** „A leplezett eszközök alkalmazására feljogosított szerv a szervhez tartozását, illetve kilétét tartósan leplező, kifejezetten ilyen feladat ellátása érdekében foglalkoztatott tagját (a továbbiakban: fedett nyomozó) a büntetőeljárásban az ügyészség engedélyével alkalmazhatja.”
+> 
+> 
+> * **231. §** „A büntetőeljárásban a következő bírói engedélyhez kötött leplezett eszközök alkalmazhatók: a) információs rendszer titkos megfigyelése, b) titkos kutatás, c) hely titkos megfigyelése, d) küldemény titkos megismerése, e) lehallgatás.”

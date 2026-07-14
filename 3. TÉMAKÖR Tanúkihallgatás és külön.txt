@@ -1,0 +1,41 @@
+3. TÉMAKÖR: Tanúkihallgatás és különleges bánásmód szimulációja
+
+#### Elméleti kifejtés (Tananyag tartalom)
+
+A tanúkihallgatás a büntetőeljárás egyik leggyakoribb, szigorú alaki szabályokhoz kötött bizonyítási cselekménye. A kihallgatás érvényességének elengedhetetlen feltétele a **tanúzási figyelmeztetés** közlése és rögzítése, amely során tisztázni kell a vallomástétel akadályait (vallomástétel tilalma vagy megtagadása).
+
+Különös figyelmet igényelnek azok a tanúk és sértettek, akik a törvény erejénél fogva **különleges bánásmódot igényelnek**. Ide tartoznak a kiskorúak, a fogyatékossággal élők, valamint a nemi élet szabadsága elleni bűncselekmények sértettjei. Az eljáró hatóságnak biztosítania kell a kíméletüket és védelmüket szolgáló speciális intézkedéseket:
+
+* **18 év alatti személyeknél:** Lehetőség szerint kép- és hangfelvételt kell készíteni a kihallgatásról, igazságügyi pszichológus szakértő vagy szaktanácsadó vonható be, és a szembesítésük kizárólag a saját hozzájárulásukkal rendelhető el.
+
+
+* **14 év alatti személyeknél (kiemelt kímélet):** Kihallgatásukra csak legvégső esetben kerülhet行, ha az attól várható bizonyíték mással nem pótolható. A kihallgatást kifejezetten erre alkalmas (gyermekbarát) helyiségben kell végezni, a nyomozás során végig ugyanannak a személynek kell kihallgatnia, és a kép- és hangfelvétel készítése kötelező. A 14 év alatti tanú szembesítése **tilos**, a helyszínen pedig a terhelt és a védő személyesen nem lehet jelen.
+
+
+* **Nemi erkölcs elleni bűncselekmények sértettjeinél:** A nyomozás során a sértettet csak a vele azonos nemű személy hallgathatja ki, és törekedni kell arra, hogy minden alkalommal ugyanaz a vizsgáló járjon el.
+
+
+
+#### Gyakorlati példa a megértéshez
+
+Ha a vizsgáló egy szexuális kényszerítés bűncselekményét észlelő 11 éves gyermek tanút hallgat ki, a törvény alapján a szituáció azonnali, halasztást nem tűrő különleges bánásmódot von maga után. A vizsgáló nem tervezhet szembesítést a gyermek és az elkövető között, mert azt a törvény abszolút jelleggel tiltja. A kihallgatásról kötelezően videófelvételt kell készíteni, és a gyanúsított védője nem ülhet bent a helyiségben a gyermekkel szemben. Ha a gyermek betöltötte a 15. életévét, a szembesítés elvben elrendelhető, de kizárólag akkor, ha ehhez a kiskorú tanú kifejezetten hozzájárul.
+
+#### Releváns jogszabályi kivonatok
+
+> **2017. évi XC. törvény (Be.)**
+> * **82. §** „Külön döntés nélkül különleges bánásmódot igénylő személynek minősül a) a tizennyolcadik életévét be nem töltött személy, b) a fogyatékos személyek [...] és c) a nemi élet szabadsága és a nemi erkölcs elleni bűncselekmény sértettje.”
+> 
+> 
+> * **87. § (1)** „A bíróság, az ügyészség és a nyomozó hatóság a tizennyolcadik életévét be nem töltött személy részvételét igénylő eljárási cselekmény esetén a) lehetőség szerint kép- és hangfelvételt készít, b) elrendelheti, hogy ba) az eljárási cselekményen igazságügyi pszichológus szakértő is jelen legyen, illetve bb) az eljárási cselekményt [...] szaktanácsadó közreműködésével hajtja végre...”
+> 
+> 
+> * **87. § (3)** „A tizennyolcadik életévét be nem töltött tanú szembesítése csak a hozzájárulásával rendelhető el.”
+> 
+> 
+> * **88. § (1)-(2)** „Tizennegyedik életévét be nem töltött személy részvételét igénylő eljárási cselekmény esetén a) az eljárási cselekmény elvégzésére csak akkor kerülhet sor, ha az attól várható bizonyíték mással nem pótolható, b) az eljárási cselekményt az erre szolgáló vagy arra alkalmassá tett helyiségben kell elvégezni [...] c) [...] a nyomozó hatóság biztosítja, hogy az eljárási cselekményt minden alkalommal ugyanazon személy végezze, d) a bíróság, az ügyészség és a nyomozó hatóság az eljárási cselekményről kép- és hangfelvételt készít. (2) Tizennegyedik életévét be nem töltött tanú szembesítése nem rendelhető el.”
+> 
+> 
+> * **89. § (1)** „A 82. § c) pontja alapján különleges bánásmódot igénylő sértett esetén a nyomozás során a) a sértettet csak a vele azonos nemű személy hallgathatja ki [...] b) a nyomozó hatóság biztosítja, hogy a sértett részvételét igénylő eljárási cselekményt minden alkalommal ugyanazon személy végezze.”
+> 
+> 
+> * **176. § (1)** „A tanút [...] figyelmeztetni kell arra, hogy a) a tanúvallomást megtagadhatja [...] b) ha vallomást tesz, köteles a legjobb tudomása és lelkiismerete szerint az igazat vallani, c) a hamis tanúzást [...] a Btk. büntetni rendeli, és d) ha vallomást tesz, vallomása az adott vagy más ügyben bizonyítási eszközként akkor is felhasználható, ha a vallomástételt a későbbiekben megtagadja...”

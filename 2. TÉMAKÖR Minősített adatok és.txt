@@ -1,0 +1,36 @@
+### 2. TÉMAKÖR: Minősített adatok és kármértékek kezelése
+
+#### Elméleti kifejtés (Tananyag tartalom)
+
+A közérdekű adatok nyilvánosságát minősítéssel korlátozni csak törvényben meghatározott védhető közérdekek (pl. honvédelem, nemzetbiztonság, bűnüldözés) érdekében, a szükségesség és arányosság elve szerint szabad. A nemzeti minősített adatoknak négy szintje létezik, amelyeket közvetlenül az határoz meg, hogy az adat érvényességi időn belüli illetéktelen megismerése vagy nyilvánosságra kerülése mekkora kárt okoz a védendő közérdeknek.
+
+* **„Szigorúan titkos!”:** Akkor indokolt, ha a biztonsági incidens *rendkívül súlyos kárt* okoz, azaz közvetlenül és tartósan veszélyezteti Magyarország szuverenitását, területi integritását vagy alkotmányos rendjét. Ilyen kár a nemzeti rejtjeltevékenység titkosítási rendszereinek felfedése vagy a hadmuveleti tervek hatékonyságának tartós gyengítése. Maximális érvényességi ideje: **30 év**.
+
+
+* **„Titkos!”:** Akkor alkalmazzák, ha a jogsértés *súlyos kárt* okoz, például ellehetetleníti vagy lényegesen akadályozza egy állami vagy közfeladatot ellátó szerv rendeltetésszerű működését, vagy az állampolgárok biztonságának komoly sérelmével jár. Maximális érvényességi ideje: **30 év**.
+
+
+* **„Bizalmas!”:** Akkor használatos, ha a fellépő *kár* ellenintézkedésekkel lényegesen enyhíthető, de az adat kiszivárgása gátolná egy legalább 5 évig terjedő szabadságvesztéssel büntetendő bűncselekmény felderítését, vagy hátráltatná a diplomáciai kapcsolatokat. Maximális érvényességi ideje: **20 év**.
+
+
+* **„Korlátozott terjesztésű!”:** Akkor indokolt, ha az incidens csupán *hátrányosan érinti* az állam érdekeit, megzavarja a szerv működési rendjét, de ez a hátrány intézkedésekkel könnyen kiküszöbölhető. Maximális érvényességi ideje: **10 év**.
+
+
+
+#### Gyakorlati példa a megértéshez
+
+Egy folyamatban lévő, nemzetközi bűnszervezet felszámolását célzó rendőrségi akció részletes, taktikai és technikai terveit legalább „Bizalmas!” vagy „Titkos!” szinten kell minősíteni, mivel azok idő előtti kiszivárgása súlyosan gátolná a súlyos bűncselekmények felderítését, és veszélyeztetné a műveletben részt vevők életét. Ezzel szemben a nemzeti rejtjelző eljárások és algoritmusok leírása kötelezően „Szigorúan titkos!” minősítést kap, mert a kompromittálódásuk visszafordíthatatlanul megsemmisítené az ország védelmi és hírszerző képességeit.
+
+#### Releváns jogszabályi kivonatok
+
+> **2009. évi CLV. törvény (Mavtv.)**
+> * **5. § (4)** „Amennyiben az adat nyilvánosságra hozatala, jogosulatlan megszerzése, módosítása vagy felhasználása, illetéktelen személy részére hozzáférhetővé, valamint az arra jogosult részére hozzáférhetetlenné tétele a) rendkívül súlyosan károsítja a minősítéssel védhető közérdeket, akkor „Szigorúan titkos!”, b) súlyosan károsítja a minősítéssel védhető közérdeket, akkor „Titkos!”, c) károsítja a minősítéssel védhető közérdeket, akkor „Bizalmas!”, d) hátrányosan érinti a minősítéssel védhető közérdeket, akkor „Korlátozott terjesztésű!” minősítési szintű.”
+> 
+> 
+> * **5. § (6)** „Az érvényességi idő: a) „Szigorúan titkos!” és „Titkos!” minősítési szintű adat esetén legfeljebb 30 év, b) „Bizalmas!” minősítési szintű adat esetén legfeljebb 20 év, c) „Korlátozott terjesztésű!” minősítési szintű adat esetén legfeljebb 10 év lehet.”
+> 
+> 
+> * **1. számú melléklet 1. pont (Szigorúan titkos kár)** „Rendkívül súlyos kárnak minősül [...] ha az adat [...] nyilvánosságra hozatala [...] közvetlenül és tartósan sérti vagy veszélyezteti Magyarország szuverenitását, területi integritását, törvényes rendjét, belső stabilitását. Visszafordíthatatlanul jelentős károkat okoz az ország honvédelmi, nemzetbiztonsági, bűnüldözési [...] érdekeiben [...] Rendkívül súlyos a kár többek között, ha tartósan gyengíti az ország honvédelmi képességeit, különösen a hadműveleti tervek és fegyverrendszerek hatékonyságát [...] felfedi a nemzeti rejtjeltevékenység titkosítási rendszereit...”
+> 
+> 
+> * **1. számú melléklet 3. pont (Bizalmas kár)** „Kárnak minősül [...] ha az adat [...] érdeksérelem vagy veszélyeztetés ellenintézkedésekkel lényegesen enyhíthető [...] gátolja valamely legalább öt évi szabadságvesztéssel büntetendő bűncselekmény felderítését vagy elősegíti valamely ilyen bűncselekmény elkövetését, megzavarja az állami vagy közfeladatot ellátó szerv működési rendjét...”
